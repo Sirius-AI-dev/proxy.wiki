@@ -1,7 +1,3 @@
-Okay, I will translate the provided "Proxy description" content into English and format it as a `README.md` file suitable for GitHub, including a table of contents and Markdown tables for the "Supported Services" section.
-
----
-
 ```markdown
 # Proxy Service
 
