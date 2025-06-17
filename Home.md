@@ -1,4 +1,3 @@
-```markdown
 # Proxy Service
 
 This document describes the Proxy Service, a GoLang-based service designed to manage incoming HTTP requests, route them based on flexible configurations, and handle responses efficiently.
@@ -249,5 +248,4 @@ To write data to a required file, simply complete the transaction with the follo
   },
   "service": "file"
 }
-```
 ```
