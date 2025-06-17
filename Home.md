@@ -61,9 +61,9 @@ To implement this approach, the following steps are necessary:
 2.  Split long-running transactions into multiple steps using Proxy Tasks.
 3.  Implement external calls (e.g., to ChatGPT) also via Proxy Tasks.
 
-## Execution
+## Installation
 
-(The provided text does not contain detailed execution instructions. Typically, this section would include build commands, running the executable, etc.)
+
 
 ## Configuration
 
