@@ -157,6 +157,8 @@ Each task is described by the following parameters:
 *   `nowait`: Do not wait for a response, run in a separate goroutine.
 *   `<group key>`: Run all tasks with the same `<group key>` in parallel goroutines and wait for all responses.
 
+[Examples and useful cases](https://github.com/Sirius-AI-dev/proxy/blob/main/examples/proxy_tasks_examples.json)
+
 ## Worker Types
 
 *   **`task_ticker`**: Periodic task execution at a fixed interval, regardless of when the previous task finished (task initiator - worker).
